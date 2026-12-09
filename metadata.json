@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Remix Remix Remix Remix DOOMSDAY: RISE OF DOOM",
+  "description": "A 2D side-view superhero stickman fighting game featuring a six-chapter story campaign, real-time team switching, and persistent character upgrades.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
